@@ -36,6 +36,7 @@ Use a **LEFT JOIN** to combine the **products** table with the **productlines** 
 
 ---
 
+
 ### **Question 3 📦**  
 **Write an SQL query** to retrieve the **orderDate**, **shippedDate**, **status**, and **customerNumber** for the first 10 orders.  
 Use a **RIGHT JOIN** to combine the **customers** table with the **orders** table using the **customerNumber** column.
